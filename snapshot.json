@@ -1,7 +1,7 @@
 {
   "ants": {},
-  "generated_at": 1795187877.4517014,
-  "generated_at_iso": "2026-11-20T15:17:57Z",
+  "generated_at": 1795188190.179684,
+  "generated_at_iso": "2026-11-20T15:23:10Z",
   "models": [
     {
       "avg_ms": 25299.5,
@@ -10,16 +10,16 @@
       "requests": 27768
     },
     {
-      "avg_ms": 7392.0,
+      "avg_ms": 7391.1,
       "errors": 86,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 16454
+      "requests": 16456
     },
     {
-      "avg_ms": 24035.5,
+      "avg_ms": 24033.9,
       "errors": 178,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 15354
+      "requests": 15355
     },
     {
       "avg_ms": 34517.4,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 19133
+    "uptime_s": 19446
   },
   "timeline": [
     {
@@ -948,31 +948,31 @@
     {
       "errors": 0,
       "hour": "2026-11-20T15:00Z",
-      "requests": 10
+      "requests": 13
     }
   ],
   "traffic": {
-    "avg_latency_ms": 25061.7,
-    "avg_ms": 19979.9,
-    "completed": 59270,
+    "avg_latency_ms": 25061.1,
+    "avg_ms": 19978.9,
+    "completed": 59273,
     "errors": 800,
     "free_tier_buyers": 37,
-    "free_tier_calls": 355,
+    "free_tier_calls": 344,
     "free_tier_ips": 14,
-    "input_tokens": 1569463250,
+    "input_tokens": 1569463289,
     "max_ms": 652316,
-    "output_tokens": 36173254,
-    "req_bytes": 6700887460,
-    "requests": 59896,
-    "resp_bytes": 3170155975,
+    "output_tokens": 36173255,
+    "req_bytes": 6700887770,
+    "requests": 59899,
+    "resp_bytes": 3170158367,
     "today": {
-      "avg_latency_ms": 49366.9,
-      "events": 346,
-      "input_tokens": 10946144,
-      "output_tokens": 262922,
-      "total_tokens": 11209066
+      "avg_latency_ms": 49225.4,
+      "events": 347,
+      "input_tokens": 10946183,
+      "output_tokens": 262923,
+      "total_tokens": 11209106
     },
-    "total_tokens": 1605636504
+    "total_tokens": 1605636544
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
