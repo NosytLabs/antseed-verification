@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1795211168.7411308,
-  "generated_at_iso": "2026-11-20T21:46:08Z",
+  "generated_at": 1795211473.2137911,
+  "generated_at_iso": "2026-11-20T21:51:13Z",
   "models": [
     {
-      "avg_ms": 25242.8,
+      "avg_ms": 25236.0,
       "errors": 515,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 27846
+      "requests": 27854
     },
     {
-      "avg_ms": 7684.3,
+      "avg_ms": 7683.9,
       "errors": 86,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 16550
+      "requests": 16551
     },
     {
-      "avg_ms": 23955.0,
+      "avg_ms": 23953.5,
       "errors": 178,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 15432
+      "requests": 15433
     },
     {
       "avg_ms": 34517.4,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 42425
+    "uptime_s": 42729
   },
   "timeline": [
     {
@@ -948,31 +948,31 @@
     {
       "errors": 0,
       "hour": "2026-11-20T21:00Z",
-      "requests": 33
+      "requests": 43
     }
   ],
   "traffic": {
-    "avg_latency_ms": 25110.2,
-    "avg_ms": 20005.2,
-    "completed": 59517,
+    "avg_latency_ms": 25109.5,
+    "avg_ms": 20002.1,
+    "completed": 59527,
     "errors": 800,
     "free_tier_buyers": 39,
-    "free_tier_calls": 314,
+    "free_tier_calls": 315,
     "free_tier_ips": 13,
-    "input_tokens": 1569806083,
+    "input_tokens": 1569806122,
     "max_ms": 652316,
-    "output_tokens": 36182847,
-    "req_bytes": 6702356113,
-    "requests": 60149,
-    "resp_bytes": 3172281185,
+    "output_tokens": 36182848,
+    "req_bytes": 6702357901,
+    "requests": 60159,
+    "resp_bytes": 3172310272,
     "today": {
-      "avg_latency_ms": 50089.5,
-      "events": 411,
-      "input_tokens": 11288977,
-      "output_tokens": 272515,
-      "total_tokens": 11561492
+      "avg_latency_ms": 49968.6,
+      "events": 412,
+      "input_tokens": 11289016,
+      "output_tokens": 272516,
+      "total_tokens": 11561532
     },
-    "total_tokens": 1605988930
+    "total_tokens": 1605988970
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
