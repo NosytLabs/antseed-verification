@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1795378597.6552207,
-  "generated_at_iso": "2026-11-22T20:16:37Z",
+  "generated_at": 1795378892.837257,
+  "generated_at_iso": "2026-11-22T20:21:32Z",
   "models": [
     {
       "avg_ms": 25017.2,
       "errors": 515,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 28434
+      "requests": 28435
     },
     {
       "avg_ms": 9033.1,
       "errors": 107,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 17204
+      "requests": 17205
     },
     {
       "avg_ms": 25435.9,
       "errors": 192,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 16244
+      "requests": 16245
     },
     {
       "avg_ms": 34517.4,
@@ -69,7 +69,7 @@
   "redacted": true,
   "schema": 1,
   "seller": {
-    "active_channels": 8,
+    "active_channels": 6,
     "dht_port": 56881,
     "free_tier": {
       "max_concurrent_buyers": 20,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 7488
+    "uptime_s": 7783
   },
   "timeline": [
     {
@@ -948,11 +948,11 @@
     {
       "errors": 0,
       "hour": "2026-11-22T20:00Z",
-      "requests": 20
+      "requests": 23
     }
   ],
   "traffic": {
-    "avg_latency_ms": 25937.2,
+    "avg_latency_ms": 25951.1,
     "avg_ms": 20633.6,
     "completed": 61483,
     "errors": 835,
@@ -962,12 +962,12 @@
     "input_tokens": 1580760563,
     "max_ms": 652316,
     "output_tokens": 37676196,
-    "req_bytes": 6746297430,
-    "requests": 62203,
+    "req_bytes": 6746297726,
+    "requests": 62206,
     "resp_bytes": 3216335707,
     "today": {
-      "avg_latency_ms": 110885.2,
-      "events": 235,
+      "avg_latency_ms": 112481.1,
+      "events": 237,
       "input_tokens": 6070478,
       "output_tokens": 544243,
       "total_tokens": 6614721
@@ -976,7 +976,7 @@
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.011921973054333576,
+    "balance_eth": 0.011921037305716834,
     "chain": "base"
   }
 }
