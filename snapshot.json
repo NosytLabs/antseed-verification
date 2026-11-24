@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1795536370.9330435,
-  "generated_at_iso": "2026-11-24T16:06:10Z",
+  "generated_at": 1795536671.8822134,
+  "generated_at_iso": "2026-11-24T16:11:11Z",
   "models": [
     {
-      "avg_ms": 24682.1,
+      "avg_ms": 24684.3,
       "errors": 516,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 29080
+      "requests": 29081
     },
     {
-      "avg_ms": 12011.0,
+      "avg_ms": 12021.0,
       "errors": 131,
       "model": "MiniMaxAI/MiniMax-M2.7",
       "requests": 17843
     },
     {
-      "avg_ms": 27807.4,
+      "avg_ms": 27805.9,
       "errors": 220,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 17486
+      "requests": 17488
     },
     {
       "avg_ms": 34517.4,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 64027
+    "uptime_s": 64328
   },
   "timeline": [
     {
@@ -948,13 +948,13 @@
     {
       "errors": 0,
       "hour": "2026-11-24T16:00Z",
-      "requests": 8
+      "requests": 11
     }
   ],
   "traffic": {
-    "avg_latency_ms": 27117.0,
-    "avg_ms": 21965.5,
-    "completed": 63846,
+    "avg_latency_ms": 27143.7,
+    "avg_ms": 21968.8,
+    "completed": 63849,
     "errors": 888,
     "free_tier_buyers": 82,
     "free_tier_calls": 697,
@@ -962,12 +962,12 @@
     "input_tokens": 1590387116,
     "max_ms": 672145,
     "output_tokens": 38382443,
-    "req_bytes": 6795842005,
-    "requests": 64730,
-    "resp_bytes": 3284849591,
+    "req_bytes": 6795842313,
+    "requests": 64733,
+    "resp_bytes": 3284852067,
     "today": {
-      "avg_latency_ms": 51021.1,
-      "events": 660,
+      "avg_latency_ms": 52521.0,
+      "events": 664,
       "input_tokens": 2013268,
       "output_tokens": 95050,
       "total_tokens": 2108318
@@ -976,7 +976,7 @@
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.011285973172304994,
+    "balance_eth": 0.011285025349874573,
     "chain": "base"
   }
 }
