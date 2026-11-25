@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1795600314.679744,
-  "generated_at_iso": "2026-11-25T09:51:54Z",
+  "generated_at": 1795600616.377376,
+  "generated_at_iso": "2026-11-25T09:56:56Z",
   "models": [
     {
-      "avg_ms": 24597.9,
+      "avg_ms": 24598.8,
       "errors": 517,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 29372
+      "requests": 29373
     },
     {
-      "avg_ms": 13329.3,
+      "avg_ms": 13334.8,
       "errors": 139,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 18085
+      "requests": 18086
     },
     {
       "avg_ms": 28783.3,
       "errors": 232,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 17957
+      "requests": 17959
     },
     {
       "avg_ms": 34517.4,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 27284
+    "uptime_s": 27586
   },
   "timeline": [
     {
@@ -948,26 +948,26 @@
     {
       "errors": 0,
       "hour": "2026-11-25T09:00Z",
-      "requests": 46
+      "requests": 50
     }
   ],
   "traffic": {
-    "avg_latency_ms": 27524.9,
-    "avg_ms": 22574.0,
-    "completed": 64781,
+    "avg_latency_ms": 27531.5,
+    "avg_ms": 22575.8,
+    "completed": 64783,
     "errors": 909,
     "free_tier_buyers": 73,
-    "free_tier_calls": 579,
+    "free_tier_calls": 580,
     "free_tier_ips": 14,
     "input_tokens": 1597699486,
     "max_ms": 672145,
     "output_tokens": 38614684,
-    "req_bytes": 6826517004,
-    "requests": 65735,
-    "resp_bytes": 3320218326,
+    "req_bytes": 6826517423,
+    "requests": 65739,
+    "resp_bytes": 3320219934,
     "today": {
-      "avg_latency_ms": 44930.7,
-      "events": 390,
+      "avg_latency_ms": 45583.1,
+      "events": 391,
       "input_tokens": 4803901,
       "output_tokens": 98173,
       "total_tokens": 4902074
@@ -976,7 +976,7 @@
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.011039499088925884,
+    "balance_eth": 0.011037447245804133,
     "chain": "base"
   }
 }
