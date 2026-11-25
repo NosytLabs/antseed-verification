@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1795650391.302962,
-  "generated_at_iso": "2026-11-25T23:46:31Z",
+  "generated_at": 1795650693.282173,
+  "generated_at_iso": "2026-11-25T23:51:33Z",
   "models": [
     {
-      "avg_ms": 24596.6,
+      "avg_ms": 24604.6,
       "errors": 517,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 29553
+      "requests": 29556
     },
     {
       "avg_ms": 30811.8,
@@ -16,10 +16,10 @@
       "requests": 18410
     },
     {
-      "avg_ms": 14498.2,
+      "avg_ms": 14526.7,
       "errors": 145,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 18285
+      "requests": 18286
     },
     {
       "avg_ms": 34517.4,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 77361
+    "uptime_s": 77663
   },
   "timeline": [
     {
@@ -948,31 +948,31 @@
     {
       "errors": 0,
       "hour": "2026-11-25T23:00Z",
-      "requests": 42
+      "requests": 46
     }
   ],
   "traffic": {
-    "avg_latency_ms": 28402.5,
-    "avg_ms": 23475.5,
-    "completed": 65506,
+    "avg_latency_ms": 28407.8,
+    "avg_ms": 23486.6,
+    "completed": 65510,
     "errors": 941,
     "free_tier_buyers": 56,
     "free_tier_calls": 612,
     "free_tier_ips": 14,
-    "input_tokens": 1600693903,
+    "input_tokens": 1600806210,
     "max_ms": 672145,
-    "output_tokens": 38734666,
-    "req_bytes": 6841304227,
-    "requests": 66569,
-    "resp_bytes": 3349110049,
+    "output_tokens": 38737772,
+    "req_bytes": 6841710332,
+    "requests": 66573,
+    "resp_bytes": 3349771273,
     "today": {
-      "avg_latency_ms": 78020.7,
-      "events": 864,
-      "input_tokens": 7798318,
-      "output_tokens": 218155,
-      "total_tokens": 8016473
+      "avg_latency_ms": 78106.4,
+      "events": 867,
+      "input_tokens": 7910625,
+      "output_tokens": 221261,
+      "total_tokens": 8131886
     },
-    "total_tokens": 1639428569
+    "total_tokens": 1639543982
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
