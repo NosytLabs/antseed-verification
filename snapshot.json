@@ -1,7 +1,7 @@
 {
   "ants": {},
-  "generated_at": 1795571656.1329045,
-  "generated_at_iso": "2026-11-25T01:54:16Z",
+  "generated_at": 1795571958.368894,
+  "generated_at_iso": "2026-11-25T01:59:18Z",
   "models": [
     {
       "avg_ms": 24604.1,
@@ -13,13 +13,13 @@
       "avg_ms": 13079.5,
       "errors": 138,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 17979
+      "requests": 17980
     },
     {
-      "avg_ms": 28510.1,
+      "avg_ms": 28507.0,
       "errors": 226,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 17725
+      "requests": 17727
     },
     {
       "avg_ms": 34517.4,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 99312
+    "uptime_s": 99615
   },
   "timeline": [
     {
@@ -948,31 +948,31 @@
     {
       "errors": 0,
       "hour": "2026-11-25T01:00Z",
-      "requests": 42
+      "requests": 45
     }
   ],
   "traffic": {
-    "avg_latency_ms": 27408.2,
-    "avg_ms": 22422.5,
-    "completed": 64320,
+    "avg_latency_ms": 27406.9,
+    "avg_ms": 22421.8,
+    "completed": 64322,
     "errors": 902,
     "free_tier_buyers": 80,
-    "free_tier_calls": 654,
+    "free_tier_calls": 656,
     "free_tier_ips": 13,
-    "input_tokens": 1593254540,
+    "input_tokens": 1593254708,
     "max_ms": 672145,
-    "output_tokens": 38556441,
-    "req_bytes": 6807760300,
-    "requests": 65244,
-    "resp_bytes": 3306666744,
+    "output_tokens": 38556443,
+    "req_bytes": 6807760638,
+    "requests": 65247,
+    "resp_bytes": 3306668473,
     "today": {
-      "avg_latency_ms": 63586.3,
-      "events": 55,
-      "input_tokens": 358955,
-      "output_tokens": 39930,
-      "total_tokens": 398885
+      "avg_latency_ms": 61371.3,
+      "events": 57,
+      "input_tokens": 359123,
+      "output_tokens": 39932,
+      "total_tokens": 399055
     },
-    "total_tokens": 1631810981
+    "total_tokens": 1631811151
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
