@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1795733967.6337333,
-  "generated_at_iso": "2026-11-26T22:59:27Z",
+  "generated_at": 1795734267.7100205,
+  "generated_at_iso": "2026-11-26T23:04:27Z",
   "models": [
     {
-      "avg_ms": 24469.9,
+      "avg_ms": 24469.1,
       "errors": 517,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 29891
+      "requests": 29892
     },
     {
       "avg_ms": 31441.3,
@@ -16,10 +16,10 @@
       "requests": 19073
     },
     {
-      "avg_ms": 15320.1,
+      "avg_ms": 15323.5,
       "errors": 148,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 18574
+      "requests": 18575
     },
     {
       "avg_ms": 34517.4,
@@ -69,7 +69,7 @@
   "redacted": true,
   "schema": 1,
   "seller": {
-    "active_channels": 6,
+    "active_channels": 5,
     "dht_port": 56881,
     "free_tier": {
       "max_concurrent_buyers": 20,
@@ -107,14 +107,9 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 160937
+    "uptime_s": 161237
   },
   "timeline": [
-    {
-      "errors": 0,
-      "hour": "2026-11-19T23:00Z",
-      "requests": 41
-    },
     {
       "errors": 0,
       "hour": "2026-11-20T00:00Z",
@@ -949,12 +944,17 @@
       "errors": 1,
       "hour": "2026-11-26T22:00Z",
       "requests": 53
+    },
+    {
+      "errors": 0,
+      "hour": "2026-11-26T23:00Z",
+      "requests": 2
     }
   ],
   "traffic": {
     "avg_latency_ms": 28608.6,
-    "avg_ms": 23860.4,
-    "completed": 66736,
+    "avg_ms": 23860.9,
+    "completed": 66738,
     "errors": 953,
     "free_tier_buyers": 46,
     "free_tier_calls": 597,
@@ -962,9 +962,9 @@
     "input_tokens": 1605919624,
     "max_ms": 672145,
     "output_tokens": 39074523,
-    "req_bytes": 6862320457,
-    "requests": 67859,
-    "resp_bytes": 3381733799,
+    "req_bytes": 6862320646,
+    "requests": 67861,
+    "resp_bytes": 3381735372,
     "today": {
       "avg_latency_ms": 38491.4,
       "events": 849,
@@ -976,7 +976,7 @@
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.01052803794529154,
+    "balance_eth": 0.010526899192307126,
     "chain": "base"
   }
 }
