@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1795710434.2886713,
-  "generated_at_iso": "2026-11-26T16:27:14Z",
+  "generated_at": 1795710734.8543806,
+  "generated_at_iso": "2026-11-26T16:32:14Z",
   "models": [
     {
-      "avg_ms": 24521.8,
+      "avg_ms": 24521.0,
       "errors": 517,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 29810
+      "requests": 29811
     },
     {
       "avg_ms": 30837.6,
@@ -16,10 +16,10 @@
       "requests": 18776
     },
     {
-      "avg_ms": 15018.7,
+      "avg_ms": 15041.7,
       "errors": 146,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 18490
+      "requests": 18491
     },
     {
       "avg_ms": 34517.4,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 137403
+    "uptime_s": 137704
   },
   "timeline": [
     {
@@ -948,31 +948,31 @@
     {
       "errors": 0,
       "hour": "2026-11-26T16:00Z",
-      "requests": 17
+      "requests": 19
     }
   ],
   "traffic": {
-    "avg_latency_ms": 28381.8,
-    "avg_ms": 23609.2,
-    "completed": 66314,
+    "avg_latency_ms": 28381.2,
+    "avg_ms": 23614.9,
+    "completed": 66316,
     "errors": 947,
     "free_tier_buyers": 42,
     "free_tier_calls": 576,
     "free_tier_ips": 15,
-    "input_tokens": 1605050321,
+    "input_tokens": 1605050505,
     "max_ms": 672145,
-    "output_tokens": 39028880,
-    "req_bytes": 6857889749,
-    "requests": 67397,
-    "resp_bytes": 3369364000,
+    "output_tokens": 39028936,
+    "req_bytes": 6857890279,
+    "requests": 67399,
+    "resp_bytes": 3369377739,
     "today": {
-      "avg_latency_ms": 26292.2,
-      "events": 542,
-      "input_tokens": 4058018,
-      "output_tokens": 289073,
-      "total_tokens": 4347091
+      "avg_latency_ms": 26247.9,
+      "events": 543,
+      "input_tokens": 4058202,
+      "output_tokens": 289129,
+      "total_tokens": 4347331
     },
-    "total_tokens": 1644079201
+    "total_tokens": 1644079441
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
