@@ -1,19 +1,19 @@
 {
   "ants": {},
-  "generated_at": 1795776777.7847264,
-  "generated_at_iso": "2026-11-27T10:52:57Z",
+  "generated_at": 1795777080.9533637,
+  "generated_at_iso": "2026-11-27T10:58:00Z",
   "models": [
     {
-      "avg_ms": 24434.5,
+      "avg_ms": 24433.0,
       "errors": 519,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 30176
+      "requests": 30178
     },
     {
-      "avg_ms": 31379.6,
+      "avg_ms": 31378.4,
       "errors": 271,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 19259
+      "requests": 19260
     },
     {
       "avg_ms": 15554.9,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 36688
+    "uptime_s": 36991
   },
   "timeline": [
     {
@@ -948,31 +948,31 @@
     {
       "errors": 1,
       "hour": "2026-11-27T10:00Z",
-      "requests": 50
+      "requests": 53
     }
   ],
   "traffic": {
-    "avg_latency_ms": 28545.2,
-    "avg_ms": 23896.1,
-    "completed": 67339,
+    "avg_latency_ms": 28543.5,
+    "avg_ms": 23895.2,
+    "completed": 67342,
     "errors": 960,
-    "free_tier_buyers": 76,
-    "free_tier_calls": 724,
+    "free_tier_buyers": 75,
+    "free_tier_calls": 704,
     "free_tier_ips": 15,
-    "input_tokens": 1611593229,
+    "input_tokens": 1611593339,
     "max_ms": 672145,
-    "output_tokens": 39123339,
-    "req_bytes": 6890441832,
-    "requests": 68476,
-    "resp_bytes": 3393238660,
+    "output_tokens": 39123342,
+    "req_bytes": 6890442169,
+    "requests": 68479,
+    "resp_bytes": 3393241070,
     "today": {
-      "avg_latency_ms": 22065.4,
-      "events": 357,
-      "input_tokens": 5546828,
-      "output_tokens": 43299,
-      "total_tokens": 5590127
+      "avg_latency_ms": 21907.7,
+      "events": 360,
+      "input_tokens": 5546938,
+      "output_tokens": 43302,
+      "total_tokens": 5590240
     },
-    "total_tokens": 1650716568
+    "total_tokens": 1650716681
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
