@@ -1,22 +1,22 @@
 {
   "ants": {},
-  "generated_at": 1795856437.6157548,
-  "generated_at_iso": "2026-11-28T09:00:37Z",
+  "generated_at": 1795856740.3810115,
+  "generated_at_iso": "2026-11-28T09:05:40Z",
   "models": [
     {
-      "avg_ms": 24338.0,
+      "avg_ms": 24336.4,
       "errors": 528,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 30595
+      "requests": 30598
     },
     {
       "avg_ms": 32539.4,
       "errors": 288,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 19827
+      "requests": 19828
     },
     {
-      "avg_ms": 16504.8,
+      "avg_ms": 16516.1,
       "errors": 153,
       "model": "MiniMaxAI/MiniMax-M2.7",
       "requests": 18977
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 28815
+    "uptime_s": 29118
   },
   "timeline": [
     {
@@ -948,31 +948,31 @@
     {
       "errors": 0,
       "hour": "2026-11-28T09:00Z",
-      "requests": 1
+      "requests": 5
     }
   ],
   "traffic": {
-    "avg_latency_ms": 28944.0,
-    "avg_ms": 24473.2,
-    "completed": 68499,
+    "avg_latency_ms": 28942.5,
+    "avg_ms": 24475.5,
+    "completed": 68503,
     "errors": 991,
     "free_tier_buyers": 85,
     "free_tier_calls": 797,
     "free_tier_ips": 25,
-    "input_tokens": 1624303683,
+    "input_tokens": 1624304128,
     "max_ms": 672145,
-    "output_tokens": 39265652,
-    "req_bytes": 6960862234,
-    "requests": 69730,
-    "resp_bytes": 3418854516,
+    "output_tokens": 39265842,
+    "req_bytes": 6960864176,
+    "requests": 69734,
+    "resp_bytes": 3418900626,
     "today": {
-      "avg_latency_ms": 35500.3,
-      "events": 211,
-      "input_tokens": 316529,
-      "output_tokens": 33587,
-      "total_tokens": 350116
+      "avg_latency_ms": 35116.4,
+      "events": 214,
+      "input_tokens": 316974,
+      "output_tokens": 33777,
+      "total_tokens": 350751
     },
-    "total_tokens": 1663569335
+    "total_tokens": 1663569970
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
