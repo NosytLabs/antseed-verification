@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1795850426.7623222,
-  "generated_at_iso": "2026-11-28T07:20:26Z",
+  "generated_at": 1795850706.6417723,
+  "generated_at_iso": "2026-11-28T07:25:06Z",
   "models": [
     {
       "avg_ms": 24348.9,
       "errors": 528,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 30575
+      "requests": 30576
     },
     {
       "avg_ms": 32535.1,
@@ -16,10 +16,10 @@
       "requests": 19799
     },
     {
-      "avg_ms": 16491.2,
+      "avg_ms": 16490.3,
       "errors": 153,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 18956
+      "requests": 18957
     },
     {
       "avg_ms": 34186.9,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 22805
+    "uptime_s": 23084
   },
   "timeline": [
     {
@@ -948,31 +948,31 @@
     {
       "errors": 1,
       "hour": "2026-11-28T07:00Z",
-      "requests": 14
+      "requests": 16
     }
   ],
   "traffic": {
-    "avg_latency_ms": 28950.7,
-    "avg_ms": 24472.1,
-    "completed": 68432,
+    "avg_latency_ms": 28950.6,
+    "avg_ms": 24471.8,
+    "completed": 68434,
     "errors": 990,
     "free_tier_buyers": 88,
     "free_tier_calls": 817,
     "free_tier_ips": 25,
-    "input_tokens": 1624298583,
+    "input_tokens": 1624298766,
     "max_ms": 672145,
-    "output_tokens": 39264680,
-    "req_bytes": 6960849037,
-    "requests": 69661,
-    "resp_bytes": 3418587808,
+    "output_tokens": 39264734,
+    "req_bytes": 6960849567,
+    "requests": 69663,
+    "resp_bytes": 3418601040,
     "today": {
-      "avg_latency_ms": 38942.7,
-      "events": 168,
-      "input_tokens": 311429,
-      "output_tokens": 32615,
-      "total_tokens": 344044
+      "avg_latency_ms": 38855.6,
+      "events": 169,
+      "input_tokens": 311612,
+      "output_tokens": 32669,
+      "total_tokens": 344281
     },
-    "total_tokens": 1663563263
+    "total_tokens": 1663563500
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
