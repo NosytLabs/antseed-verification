@@ -1,7 +1,7 @@
 {
   "ants": {},
-  "generated_at": 1795954786.8573298,
-  "generated_at_iso": "2026-11-29T12:19:46Z",
+  "generated_at": 1795955088.0195472,
+  "generated_at_iso": "2026-11-29T12:24:48Z",
   "models": [
     {
       "avg_ms": 24325.5,
@@ -10,10 +10,10 @@
       "requests": 30889
     },
     {
-      "avg_ms": 63053.0,
+      "avg_ms": 63129.0,
       "errors": 782,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 27642
+      "requests": 27675
     },
     {
       "avg_ms": 17143.7,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 29065
+    "uptime_s": 29366
   },
   "timeline": [
     {
@@ -948,35 +948,35 @@
     {
       "errors": 4,
       "hour": "2026-11-29T12:00Z",
-      "requests": 183
+      "requests": 216
     }
   ],
   "traffic": {
-    "avg_latency_ms": 30742.6,
-    "avg_ms": 35802.3,
-    "completed": 74161,
+    "avg_latency_ms": 30657.0,
+    "avg_ms": 35838.4,
+    "completed": 74181,
     "errors": 1488,
     "free_tier_buyers": 754,
-    "free_tier_calls": 24301,
+    "free_tier_calls": 24684,
     "free_tier_ips": 571,
-    "input_tokens": 1804347029,
+    "input_tokens": 1804449517,
     "max_ms": 1217035,
-    "output_tokens": 48610974,
-    "req_bytes": 8325323312,
-    "requests": 78112,
-    "resp_bytes": 4541973683,
+    "output_tokens": 48628361,
+    "req_bytes": 8327256706,
+    "requests": 78145,
+    "resp_bytes": 4550101483,
     "today": {
-      "avg_latency_ms": 28725.3,
-      "events": 22662,
-      "input_tokens": 154883078,
-      "output_tokens": 8392473,
-      "total_tokens": 163275551
+      "avg_latency_ms": 28503.4,
+      "events": 23050,
+      "input_tokens": 154985566,
+      "output_tokens": 8409860,
+      "total_tokens": 163395426
     },
-    "total_tokens": 1852958003
+    "total_tokens": 1853077878
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.007913571972675788,
+    "balance_eth": 0.007900560189879571,
     "chain": "base"
   }
 }
