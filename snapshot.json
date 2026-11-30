@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1796054043.1826496,
-  "generated_at_iso": "2026-11-30T15:54:03Z",
+  "generated_at": 1796054340.660653,
+  "generated_at_iso": "2026-11-30T15:59:00Z",
   "models": [
     {
-      "avg_ms": 96221.0,
-      "errors": 1231,
+      "avg_ms": 96375.3,
+      "errors": 1233,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 38048
+      "requests": 38062
     },
     {
       "avg_ms": 24360.8,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 50030
+    "uptime_s": 50327
   },
   "timeline": [
     {
@@ -946,37 +946,37 @@
       "requests": 409
     },
     {
-      "errors": 8,
+      "errors": 10,
       "hour": "2026-11-30T15:00Z",
-      "requests": 274
+      "requests": 288
     }
   ],
   "traffic": {
-    "avg_latency_ms": 36986.0,
-    "avg_ms": 51909.4,
+    "avg_latency_ms": 36998.2,
+    "avg_ms": 51980.3,
     "completed": 79828,
-    "errors": 1941,
+    "errors": 1943,
     "free_tier_buyers": 371,
-    "free_tier_calls": 20989,
+    "free_tier_calls": 21071,
     "free_tier_ips": 289,
-    "input_tokens": 1967262936,
+    "input_tokens": 1967370116,
     "max_ms": 1217035,
-    "output_tokens": 92506576,
-    "req_bytes": 10719566805,
-    "requests": 88962,
+    "output_tokens": 92506608,
+    "req_bytes": 10719783951,
+    "requests": 88976,
     "resp_bytes": 6049225072,
     "today": {
-      "avg_latency_ms": 50004.0,
-      "events": 16582,
-      "input_tokens": 103573310,
-      "output_tokens": 28730944,
-      "total_tokens": 132304254
+      "avg_latency_ms": 50004.6,
+      "events": 16670,
+      "input_tokens": 103680490,
+      "output_tokens": 28730976,
+      "total_tokens": 132411466
     },
-    "total_tokens": 2059769512
+    "total_tokens": 2059876724
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.006223600329586046,
+    "balance_eth": 0.006216776146317223,
     "chain": "base"
   }
 }
