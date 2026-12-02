@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1796184667.7087426,
-  "generated_at_iso": "2026-12-02T04:11:07Z",
+  "generated_at": 1796184969.3177602,
+  "generated_at_iso": "2026-12-02T04:16:09Z",
   "models": [
     {
-      "avg_ms": 105710.3,
+      "avg_ms": 105695.6,
       "errors": 2035,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 48920
+      "requests": 48933
     },
     {
-      "avg_ms": 24343.3,
+      "avg_ms": 24342.5,
       "errors": 532,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 31503
+      "requests": 31504
     },
     {
-      "avg_ms": 18804.6,
+      "avg_ms": 18803.7,
       "errors": 170,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 19880
+      "requests": 19881
     },
     {
       "avg_ms": 34186.9,
@@ -69,7 +69,7 @@
   "redacted": true,
   "schema": 1,
   "seller": {
-    "active_channels": 90,
+    "active_channels": 91,
     "dht_port": 56881,
     "free_tier": {
       "max_concurrent_buyers": 20,
@@ -107,7 +107,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 94114
+    "uptime_s": 94416
   },
   "timeline": [
     {
@@ -948,35 +948,35 @@
     {
       "errors": 0,
       "hour": "2026-12-02T04:00Z",
-      "requests": 73
+      "requests": 89
     }
   ],
   "traffic": {
-    "avg_latency_ms": 40052.2,
-    "avg_ms": 60562.8,
-    "completed": 87792,
+    "avg_latency_ms": 40052.3,
+    "avg_ms": 60559.5,
+    "completed": 87804,
     "errors": 2759,
-    "free_tier_buyers": 375,
-    "free_tier_calls": 13396,
-    "free_tier_ips": 310,
-    "input_tokens": 2188372916,
+    "free_tier_buyers": 376,
+    "free_tier_calls": 13410,
+    "free_tier_ips": 311,
+    "input_tokens": 2189021245,
     "max_ms": 1436160,
-    "output_tokens": 125928825,
-    "req_bytes": 13796451228,
-    "requests": 100642,
-    "resp_bytes": 8198895221,
+    "output_tokens": 125940614,
+    "req_bytes": 13799107985,
+    "requests": 100657,
+    "resp_bytes": 8201551593,
     "today": {
-      "avg_latency_ms": 51171.2,
-      "events": 2772,
-      "input_tokens": 14548784,
-      "output_tokens": 721551,
-      "total_tokens": 15270335
+      "avg_latency_ms": 51136.4,
+      "events": 2782,
+      "input_tokens": 15197113,
+      "output_tokens": 733340,
+      "total_tokens": 15930453
     },
-    "total_tokens": 2314301741
+    "total_tokens": 2314961859
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.004046917496222225,
+    "balance_eth": 0.004041692229214314,
     "chain": "base"
   }
 }
