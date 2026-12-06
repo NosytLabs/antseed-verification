@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1796577450.414617,
-  "generated_at_iso": "2026-12-06T17:17:30Z",
+  "generated_at": 1796577749.8785152,
+  "generated_at_iso": "2026-12-06T17:22:29Z",
   "models": [
     {
       "avg_ms": 103773.1,
       "errors": 2490,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 61826
+      "requests": 61827
     },
     {
       "avg_ms": 24101.9,
@@ -16,10 +16,10 @@
       "requests": 33008
     },
     {
-      "avg_ms": 19650.0,
+      "avg_ms": 19649.0,
       "errors": 178,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 21263
+      "requests": 21264
     },
     {
       "avg_ms": 34186.9,
@@ -113,7 +113,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 69027
+    "uptime_s": 69327
   },
   "timeline": [
     {
@@ -954,35 +954,35 @@
     {
       "errors": 0,
       "hour": "2026-12-06T17:00Z",
-      "requests": 12
+      "requests": 14
     }
   ],
   "traffic": {
-    "avg_latency_ms": 42082.7,
-    "avg_ms": 63547.9,
-    "completed": 100948,
+    "avg_latency_ms": 42082.4,
+    "avg_ms": 63547.3,
+    "completed": 100949,
     "errors": 3223,
     "free_tier_buyers": 325,
     "free_tier_calls": 6229,
     "free_tier_ips": 253,
-    "input_tokens": 2388473125,
+    "input_tokens": 2388473164,
     "max_ms": 1436160,
-    "output_tokens": 216527045,
-    "req_bytes": 15796152546,
-    "requests": 116437,
-    "resp_bytes": 11521385834,
+    "output_tokens": 216527046,
+    "req_bytes": 15796152764,
+    "requests": 116439,
+    "resp_bytes": 11521386621,
     "today": {
-      "avg_latency_ms": 26673.9,
-      "events": 283,
-      "input_tokens": 817129,
-      "output_tokens": 89490,
-      "total_tokens": 906619
+      "avg_latency_ms": 26582.0,
+      "events": 284,
+      "input_tokens": 817168,
+      "output_tokens": 89491,
+      "total_tokens": 906659
     },
-    "total_tokens": 2605000170
+    "total_tokens": 2605000210
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.001007458341387518,
+    "balance_eth": 0.001004943645341856,
     "chain": "base"
   }
 }
