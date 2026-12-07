@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1796644719.8591764,
-  "generated_at_iso": "2026-12-07T11:58:39Z",
+  "generated_at": 1796645022.017217,
+  "generated_at_iso": "2026-12-07T12:03:42Z",
   "models": [
     {
-      "avg_ms": 103363.3,
+      "avg_ms": 103359.7,
       "errors": 2498,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 62134
+      "requests": 62136
     },
     {
-      "avg_ms": 24042.3,
+      "avg_ms": 24041.6,
       "errors": 533,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 33232
+      "requests": 33233
     },
     {
-      "avg_ms": 19562.4,
+      "avg_ms": 19564.9,
       "errors": 180,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 21534
+      "requests": 21535
     },
     {
       "avg_ms": 34186.9,
@@ -113,14 +113,9 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 16951
+    "uptime_s": 17253
   },
   "timeline": [
-    {
-      "errors": 8,
-      "hour": "2026-11-30T12:00Z",
-      "requests": 251
-    },
     {
       "errors": 6,
       "hour": "2026-11-30T13:00Z",
@@ -954,13 +949,18 @@
     {
       "errors": 1,
       "hour": "2026-12-07T11:00Z",
-      "requests": 58
+      "requests": 59
+    },
+    {
+      "errors": 0,
+      "hour": "2026-12-07T12:00Z",
+      "requests": 3
     }
   ],
   "traffic": {
-    "avg_latency_ms": 42022.5,
-    "avg_ms": 63231.9,
-    "completed": 101717,
+    "avg_latency_ms": 42024.4,
+    "avg_ms": 63230.3,
+    "completed": 101721,
     "errors": 3234,
     "free_tier_buyers": 325,
     "free_tier_calls": 6229,
@@ -968,12 +968,12 @@
     "input_tokens": 2390095727,
     "max_ms": 1436160,
     "output_tokens": 216569472,
-    "req_bytes": 15804165983,
-    "requests": 117240,
-    "resp_bytes": 11531069021,
+    "req_bytes": 15804166386,
+    "requests": 117244,
+    "resp_bytes": 11531072390,
     "today": {
-      "avg_latency_ms": 20343.0,
-      "events": 199,
+      "avg_latency_ms": 21741.3,
+      "events": 200,
       "input_tokens": 637616,
       "output_tokens": 21536,
       "total_tokens": 659152
