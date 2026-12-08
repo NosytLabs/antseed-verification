@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1796687847.9440286,
-  "generated_at_iso": "2026-12-07T23:57:27Z",
+  "generated_at": 1796688149.6122944,
+  "generated_at_iso": "2026-12-08T00:02:29Z",
   "models": [
     {
-      "avg_ms": 103120.0,
+      "avg_ms": 103118.2,
       "errors": 2505,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 62320
+      "requests": 62321
     },
     {
-      "avg_ms": 23965.3,
+      "avg_ms": 23964.8,
       "errors": 533,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 33376
+      "requests": 33377
     },
     {
-      "avg_ms": 19948.0,
+      "avg_ms": 19947.1,
       "errors": 185,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 21683
+      "requests": 21684
     },
     {
       "avg_ms": 34186.9,
@@ -113,14 +113,9 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 60079
+    "uptime_s": 60381
   },
   "timeline": [
-    {
-      "errors": 17,
-      "hour": "2026-12-01T00:00Z",
-      "requests": 333
-    },
     {
       "errors": 19,
       "hour": "2026-12-01T01:00Z",
@@ -955,12 +950,17 @@
       "errors": 0,
       "hour": "2026-12-07T23:00Z",
       "requests": 36
+    },
+    {
+      "errors": 0,
+      "hour": "2026-12-08T00:00Z",
+      "requests": 3
     }
   ],
   "traffic": {
     "avg_latency_ms": 42017.1,
-    "avg_ms": 63119.9,
-    "completed": 102178,
+    "avg_ms": 63118.3,
+    "completed": 102181,
     "errors": 3246,
     "free_tier_buyers": 325,
     "free_tier_calls": 6229,
@@ -968,15 +968,15 @@
     "input_tokens": 2390429103,
     "max_ms": 1436160,
     "output_tokens": 216598700,
-    "req_bytes": 15806258678,
-    "requests": 117719,
-    "resp_bytes": 11538064187,
+    "req_bytes": 15806258974,
+    "requests": 117722,
+    "resp_bytes": 11538066620,
     "today": {
-      "avg_latency_ms": 27245.2,
-      "events": 340,
-      "input_tokens": 970992,
-      "output_tokens": 50764,
-      "total_tokens": 1021756
+      "avg_latency_ms": null,
+      "events": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     },
     "total_tokens": 2607027803
   },
