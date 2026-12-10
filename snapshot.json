@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1796928912.5556126,
-  "generated_at_iso": "2026-12-10T18:55:12Z",
+  "generated_at": 1796929215.9384286,
+  "generated_at_iso": "2026-12-10T19:00:15Z",
   "models": [
     {
-      "avg_ms": 101722.9,
+      "avg_ms": 101721.1,
       "errors": 2520,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 63138
+      "requests": 63139
     },
     {
-      "avg_ms": 23693.3,
+      "avg_ms": 23692.7,
       "errors": 541,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 34192
+      "requests": 34193
     },
     {
       "avg_ms": 21044.1,
       "errors": 203,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 22806
+      "requests": 22807
     },
     {
       "avg_ms": 34186.9,
@@ -75,7 +75,7 @@
   "redacted": true,
   "schema": 1,
   "seller": {
-    "active_channels": 5,
+    "active_channels": 4,
     "dht_port": 56881,
     "free_tier": {
       "max_concurrent_buyers": 20,
@@ -113,7 +113,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 74871
+    "uptime_s": 75174
   },
   "timeline": [
     {
@@ -954,13 +954,13 @@
     {
       "errors": 0,
       "hour": "2026-12-10T18:00Z",
-      "requests": 33
+      "requests": 36
     }
   ],
   "traffic": {
     "avg_latency_ms": 41967.2,
-    "avg_ms": 62139.4,
-    "completed": 104895,
+    "avg_ms": 62138.4,
+    "completed": 104897,
     "errors": 3287,
     "free_tier_buyers": 57,
     "free_tier_calls": 520,
@@ -968,9 +968,9 @@
     "input_tokens": 2398221386,
     "max_ms": 1436160,
     "output_tokens": 217640262,
-    "req_bytes": 15842612576,
-    "requests": 120479,
-    "resp_bytes": 11567395045,
+    "req_bytes": 15842612872,
+    "requests": 120482,
+    "resp_bytes": 11567396659,
     "today": {
       "avg_latency_ms": 37893.0,
       "events": 505,
@@ -982,7 +982,7 @@
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": 0.000697078601056454,
+    "balance_eth": 0.000695945076208194,
     "chain": "base"
   }
 }
