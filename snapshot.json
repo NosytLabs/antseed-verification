@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1797255642.2763464,
-  "generated_at_iso": "2026-12-14T13:40:42Z",
+  "generated_at": 1797261749.7837675,
+  "generated_at_iso": "2026-12-14T15:22:29Z",
   "models": [
     {
-      "avg_ms": 99986.5,
+      "avg_ms": 99979.7,
       "errors": 2536,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 64177
+      "requests": 64181
     },
     {
-      "avg_ms": 24342.7,
+      "avg_ms": 24340.1,
       "errors": 601,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 35193
+      "requests": 35197
     },
     {
-      "avg_ms": 21286.5,
+      "avg_ms": 21328.1,
       "errors": 233,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 24602
+      "requests": 24606
     },
     {
       "avg_ms": 34186.9,
@@ -113,14 +113,9 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 54660
+    "uptime_s": 60659
   },
   "timeline": [
-    {
-      "errors": 0,
-      "hour": "2026-12-07T14:00Z",
-      "requests": 41
-    },
     {
       "errors": 0,
       "hour": "2026-12-07T15:00Z",
@@ -955,22 +950,27 @@
       "errors": 2,
       "hour": "2026-12-14T13:00Z",
       "requests": 15
+    },
+    {
+      "errors": 0,
+      "hour": "2026-12-14T14:00Z",
+      "requests": 12
     }
   ],
   "traffic": {
     "avg_latency_ms": 41625.0,
-    "avg_ms": 60922.5,
-    "completed": 108653,
-    "errors": 3392,
+    "avg_ms": 60925.4,
+    "completed": 108666,
+    "errors": 3393,
     "free_tier_buyers": 87,
     "free_tier_calls": 371,
     "free_tier_ips": 8,
     "input_tokens": 2409871799,
     "max_ms": 1436160,
     "output_tokens": 220474044,
-    "req_bytes": 15903277969,
-    "requests": 124326,
-    "resp_bytes": 11625800109,
+    "req_bytes": 15903279153,
+    "requests": 124338,
+    "resp_bytes": 11625809924,
     "today": {
       "avg_latency_ms": 227785.2,
       "events": 5,
@@ -982,7 +982,7 @@
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
-    "balance_eth": null,
+    "balance_eth": 0.000129035745157134,
     "chain": "base"
   }
 }
