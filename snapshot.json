@@ -1,25 +1,25 @@
 {
   "ants": {},
-  "generated_at": 1797262316.1071203,
-  "generated_at_iso": "2026-12-14T15:31:56Z",
+  "generated_at": 1797262372.9083724,
+  "generated_at_iso": "2026-12-14T15:32:52Z",
   "models": [
     {
-      "avg_ms": 99979.7,
+      "avg_ms": 99978.0,
       "errors": 2536,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 64181
+      "requests": 64182
     },
     {
-      "avg_ms": 24340.1,
+      "avg_ms": 24339.5,
       "errors": 601,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 35197
+      "requests": 35198
     },
     {
-      "avg_ms": 21328.1,
+      "avg_ms": 21327.2,
       "errors": 233,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 24606
+      "requests": 24607
     },
     {
       "avg_ms": 34186.9,
@@ -75,52 +75,23 @@
   "redacted": true,
   "schema": 1,
   "seller": {
-    "active_channels": 2,
-    "dht_port": 56881,
+    "active_channels": 0,
+    "dht_port": null,
     "free_tier": {
       "max_concurrent_buyers": 20,
       "max_upload_bytes": 16777216,
       "per_buyer_per_day": 150,
       "per_ip_per_day": 150
     },
-    "peer_count": 0,
+    "peer_count": null,
     "peer_id": "7b35030f77793159e86933e678b4e502c8fd9509",
-    "pricing": {
-      "oma-ai": {
-        "defaults": {
-          "inputUsdPerMillion": 0,
-          "outputUsdPerMillion": 0
-        },
-        "services": {
-          "deepseek-v4-flash-0731": {
-            "cachedInputUsdPerMillion": 0,
-            "inputUsdPerMillion": 0.01,
-            "outputUsdPerMillion": 0
-          },
-          "glm-5.3-flash": {
-            "cachedInputUsdPerMillion": 0,
-            "inputUsdPerMillion": 0.02,
-            "outputUsdPerMillion": 0
-          },
-          "minimax-m2.7": {
-            "cachedInputUsdPerMillion": 0,
-            "inputUsdPerMillion": 0.01,
-            "outputUsdPerMillion": 0
-          }
-        }
-      }
-    },
+    "pricing": {},
     "provider": "oma-ai",
-    "signaling_port": 56882,
-    "state": "seeding",
-    "uptime_s": 61414
+    "signaling_port": null,
+    "state": "unknown",
+    "uptime_s": null
   },
   "timeline": [
-    {
-      "errors": 0,
-      "hour": "2026-12-07T15:00Z",
-      "requests": 37
-    },
     {
       "errors": 4,
       "hour": "2026-12-07T16:00Z",
@@ -955,12 +926,17 @@
       "errors": 0,
       "hour": "2026-12-14T14:00Z",
       "requests": 12
+    },
+    {
+      "errors": 0,
+      "hour": "2026-12-14T15:00Z",
+      "requests": 6
     }
   ],
   "traffic": {
     "avg_latency_ms": 41625.0,
-    "avg_ms": 60925.4,
-    "completed": 108666,
+    "avg_ms": 60922.3,
+    "completed": 108672,
     "errors": 3393,
     "free_tier_buyers": 87,
     "free_tier_calls": 371,
@@ -968,9 +944,9 @@
     "input_tokens": 2409871799,
     "max_ms": 1436160,
     "output_tokens": 220474044,
-    "req_bytes": 15903279153,
-    "requests": 124338,
-    "resp_bytes": 11625809924,
+    "req_bytes": 15903279449,
+    "requests": 124344,
+    "resp_bytes": 11625812644,
     "today": {
       "avg_latency_ms": 227785.2,
       "events": 5,
