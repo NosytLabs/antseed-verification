@@ -1,7 +1,7 @@
 {
   "ants": {},
-  "generated_at": 1797308327.9240098,
-  "generated_at_iso": "2026-12-15T04:18:47Z",
+  "generated_at": 1797308629.9535336,
+  "generated_at_iso": "2026-12-15T04:23:49Z",
   "models": [
     {
       "avg_ms": 99735.2,
@@ -10,16 +10,16 @@
       "requests": 64328
     },
     {
-      "avg_ms": 24336.1,
+      "avg_ms": 24335.4,
       "errors": 603,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 35350
+      "requests": 35351
     },
     {
-      "avg_ms": 21331.8,
+      "avg_ms": 21332.4,
       "errors": 237,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 24762
+      "requests": 24765
     },
     {
       "avg_ms": 34186.9,
@@ -113,7 +113,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 43269
+    "uptime_s": 43572
   },
   "timeline": [
     {
@@ -954,31 +954,31 @@
     {
       "errors": 0,
       "hour": "2026-12-15T04:00Z",
-      "requests": 14
+      "requests": 18
     }
   ],
   "traffic": {
-    "avg_latency_ms": 41608.3,
-    "avg_ms": 60745.2,
-    "completed": 109132,
+    "avg_latency_ms": 41608.0,
+    "avg_ms": 60743.8,
+    "completed": 109136,
     "errors": 3399,
     "free_tier_buyers": 87,
     "free_tier_calls": 371,
     "free_tier_ips": 8,
-    "input_tokens": 2410662386,
+    "input_tokens": 2410733683,
     "max_ms": 1436160,
-    "output_tokens": 220512582,
-    "req_bytes": 15907446250,
-    "requests": 124812,
-    "resp_bytes": 11629457971,
+    "output_tokens": 220513123,
+    "req_bytes": 15907757498,
+    "requests": 124816,
+    "resp_bytes": 11629575297,
     "today": {
-      "avg_latency_ms": 12846.6,
-      "events": 52,
-      "input_tokens": 336298,
-      "output_tokens": 2146,
-      "total_tokens": 338444
+      "avg_latency_ms": 13574.3,
+      "events": 55,
+      "input_tokens": 407595,
+      "output_tokens": 2687,
+      "total_tokens": 410282
     },
-    "total_tokens": 2631174968
+    "total_tokens": 2631246806
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
