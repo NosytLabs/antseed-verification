@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1797378918.0852993,
-  "generated_at_iso": "2026-12-15T23:55:18Z",
+  "generated_at": 1797379222.682123,
+  "generated_at_iso": "2026-12-16T00:00:22Z",
   "models": [
     {
       "avg_ms": 99328.2,
       "errors": 2536,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 64589
+      "requests": 64590
     },
     {
       "avg_ms": 24306.2,
@@ -16,10 +16,10 @@
       "requests": 35610
     },
     {
-      "avg_ms": 21217.6,
+      "avg_ms": 21216.8,
       "errors": 237,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 25005
+      "requests": 25006
     },
     {
       "avg_ms": 34186.9,
@@ -113,14 +113,9 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 51557
+    "uptime_s": 51861
   },
   "timeline": [
-    {
-      "errors": 3,
-      "hour": "2026-12-09T00:00Z",
-      "requests": 38
-    },
     {
       "errors": 0,
       "hour": "2026-12-09T01:00Z",
@@ -954,13 +949,18 @@
     {
       "errors": 0,
       "hour": "2026-12-15T23:00Z",
-      "requests": 36
+      "requests": 37
+    },
+    {
+      "errors": 0,
+      "hour": "2026-12-16T00:00Z",
+      "requests": 1
     }
   ],
   "traffic": {
     "avg_latency_ms": 41576.9,
-    "avg_ms": 60435.5,
-    "completed": 109901,
+    "avg_ms": 60435.0,
+    "completed": 109902,
     "errors": 3400,
     "free_tier_buyers": 87,
     "free_tier_calls": 371,
@@ -968,15 +968,15 @@
     "input_tokens": 2414647993,
     "max_ms": 1436160,
     "output_tokens": 220589269,
-    "req_bytes": 15931555324,
-    "requests": 125582,
-    "resp_bytes": 11642578812,
+    "req_bytes": 15931555419,
+    "requests": 125583,
+    "resp_bytes": 11642579528,
     "today": {
-      "avg_latency_ms": 22477.8,
-      "events": 299,
-      "input_tokens": 4321905,
-      "output_tokens": 78833,
-      "total_tokens": 4400738
+      "avg_latency_ms": null,
+      "events": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     },
     "total_tokens": 2635237262
   },
