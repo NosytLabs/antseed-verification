@@ -1,19 +1,19 @@
 {
   "ants": {},
-  "generated_at": 1798199691.4369102,
-  "generated_at_iso": "2026-12-25T11:54:51Z",
+  "generated_at": 1798199993.493859,
+  "generated_at_iso": "2026-12-25T11:59:53Z",
   "models": [
     {
-      "avg_ms": 86976.2,
+      "avg_ms": 86948.5,
       "errors": 3296,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 74882
+      "requests": 74911
     },
     {
-      "avg_ms": 25263.9,
+      "avg_ms": 25276.9,
       "errors": 1324,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 37610
+      "requests": 37617
     },
     {
       "avg_ms": 20503.2,
@@ -113,7 +113,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 49910
+    "uptime_s": 50212
   },
   "timeline": [
     {
@@ -954,31 +954,31 @@
     {
       "errors": 0,
       "hour": "2026-12-25T11:00Z",
-      "requests": 423
+      "requests": 459
     }
   ],
   "traffic": {
-    "avg_latency_ms": 40349.2,
-    "avg_ms": 56205.4,
-    "completed": 123587,
+    "avg_latency_ms": 40348.9,
+    "avg_ms": 56200.0,
+    "completed": 123628,
     "errors": 5555,
     "free_tier_buyers": 87,
     "free_tier_calls": 371,
     "free_tier_ips": 8,
-    "input_tokens": 3065023258,
+    "input_tokens": 3067255486,
     "max_ms": 1436160,
-    "output_tokens": 223511888,
-    "req_bytes": 19783371417,
-    "requests": 139332,
-    "resp_bytes": 12282259359,
+    "output_tokens": 223520818,
+    "req_bytes": 19794853793,
+    "requests": 139368,
+    "resp_bytes": 12284266467,
     "today": {
-      "avg_latency_ms": 27604.9,
-      "events": 5210,
-      "input_tokens": 329638339,
-      "output_tokens": 1541430,
-      "total_tokens": 331179769
+      "avg_latency_ms": 27694.4,
+      "events": 5251,
+      "input_tokens": 331870567,
+      "output_tokens": 1550360,
+      "total_tokens": 333420927
     },
-    "total_tokens": 3288535146
+    "total_tokens": 3290776304
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
