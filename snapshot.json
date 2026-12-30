@@ -1,19 +1,19 @@
 {
   "ants": {},
-  "generated_at": 1798654751.3931134,
-  "generated_at_iso": "2026-12-30T18:19:11Z",
+  "generated_at": 1798655053.3902304,
+  "generated_at_iso": "2026-12-30T18:24:13Z",
   "models": [
     {
-      "avg_ms": 57870.5,
+      "avg_ms": 57862.7,
       "errors": 3619,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 123736
+      "requests": 123767
     },
     {
-      "avg_ms": 28742.1,
+      "avg_ms": 28741.6,
       "errors": 1444,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 41177
+      "requests": 41178
     },
     {
       "avg_ms": 20968.0,
@@ -108,7 +108,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 67143
+    "uptime_s": 67445
   },
   "timeline": [
     {
@@ -949,31 +949,31 @@
     {
       "errors": 0,
       "hour": "2026-12-30T18:00Z",
-      "requests": 128
+      "requests": 160
     }
   ],
   "traffic": {
-    "avg_latency_ms": 35198.4,
-    "avg_ms": 45866.6,
-    "completed": 177459,
+    "avg_latency_ms": 35197.1,
+    "avg_ms": 45863.3,
+    "completed": 177489,
     "errors": 6004,
     "free_tier_buyers": 56,
     "free_tier_calls": 319,
     "free_tier_ips": 22,
-    "input_tokens": 6465155915,
+    "input_tokens": 6467142815,
     "max_ms": 1436160,
-    "output_tokens": 241485708,
-    "req_bytes": 39381386571,
-    "requests": 193312,
-    "resp_bytes": 15813236532,
+    "output_tokens": 241493040,
+    "req_bytes": 39393653476,
+    "requests": 193344,
+    "resp_bytes": 15814965952,
     "today": {
-      "avg_latency_ms": 23055.0,
-      "events": 7304,
-      "input_tokens": 489554177,
-      "output_tokens": 2361637,
-      "total_tokens": 491915814
+      "avg_latency_ms": 23069.6,
+      "events": 7333,
+      "input_tokens": 491541077,
+      "output_tokens": 2368969,
+      "total_tokens": 493910046
     },
-    "total_tokens": 6706641623
+    "total_tokens": 6708635855
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
