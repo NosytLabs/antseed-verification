@@ -1,19 +1,19 @@
 {
   "ants": {},
-  "generated_at": 1798636953.524495,
-  "generated_at_iso": "2026-12-30T13:22:33Z",
+  "generated_at": 1798637254.6789443,
+  "generated_at_iso": "2026-12-30T13:27:34Z",
   "models": [
     {
-      "avg_ms": 58470.0,
+      "avg_ms": 58458.3,
       "errors": 3618,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 121831
+      "requests": 121864
     },
     {
-      "avg_ms": 28275.4,
+      "avg_ms": 28287.3,
       "errors": 1440,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 41068
+      "requests": 41070
     },
     {
       "avg_ms": 20968.0,
@@ -108,7 +108,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 49345
+    "uptime_s": 49646
   },
   "timeline": [
     {
@@ -949,31 +949,31 @@
     {
       "errors": 0,
       "hour": "2026-12-30T13:00Z",
-      "requests": 158
+      "requests": 193
     }
   ],
   "traffic": {
-    "avg_latency_ms": 35249.9,
-    "avg_ms": 46025.1,
-    "completed": 175451,
+    "avg_latency_ms": 35249.6,
+    "avg_ms": 46022.5,
+    "completed": 175488,
     "errors": 5999,
     "free_tier_buyers": 56,
     "free_tier_calls": 319,
     "free_tier_ips": 22,
-    "input_tokens": 6330644818,
+    "input_tokens": 6333071259,
     "max_ms": 1436160,
-    "output_tokens": 240827689,
-    "req_bytes": 38603759467,
-    "requests": 191298,
-    "resp_bytes": 15667723977,
+    "output_tokens": 240840259,
+    "req_bytes": 38616819385,
+    "requests": 191333,
+    "resp_bytes": 15670449194,
     "today": {
-      "avg_latency_ms": 20399.4,
-      "events": 5315,
-      "input_tokens": 355043080,
-      "output_tokens": 1703618,
-      "total_tokens": 356746698
+      "avg_latency_ms": 20490.4,
+      "events": 5352,
+      "input_tokens": 357469521,
+      "output_tokens": 1716188,
+      "total_tokens": 359185709
     },
-    "total_tokens": 6571472507
+    "total_tokens": 6573911518
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
