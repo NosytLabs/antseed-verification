@@ -1,19 +1,19 @@
 {
   "ants": {},
-  "generated_at": 1798700596.9641244,
-  "generated_at_iso": "2026-12-31T07:03:16Z",
+  "generated_at": 1798700897.5716922,
+  "generated_at_iso": "2026-12-31T07:08:17Z",
   "models": [
     {
-      "avg_ms": 56351.8,
+      "avg_ms": 56340.8,
       "errors": 3671,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 128662
+      "requests": 128693
     },
     {
-      "avg_ms": 29104.9,
+      "avg_ms": 29104.2,
       "errors": 1450,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 41384
+      "requests": 41385
     },
     {
       "avg_ms": 20968.0,
@@ -108,7 +108,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 112988
+    "uptime_s": 113289
   },
   "timeline": [
     {
@@ -949,31 +949,31 @@
     {
       "errors": 0,
       "hour": "2026-12-31T07:00Z",
-      "requests": 23
+      "requests": 56
     }
   ],
   "traffic": {
-    "avg_latency_ms": 34882.2,
-    "avg_ms": 45264.5,
-    "completed": 182564,
+    "avg_latency_ms": 34879.3,
+    "avg_ms": 45259.2,
+    "completed": 182599,
     "errors": 6062,
     "free_tier_buyers": 56,
     "free_tier_calls": 319,
     "free_tier_ips": 22,
-    "input_tokens": 6796485511,
+    "input_tokens": 6798746349,
     "max_ms": 1436160,
-    "output_tokens": 243038251,
-    "req_bytes": 41318223158,
-    "requests": 198445,
-    "resp_bytes": 16153286345,
+    "output_tokens": 243046535,
+    "req_bytes": 41330491201,
+    "requests": 198477,
+    "resp_bytes": 16155242587,
     "today": {
-      "avg_latency_ms": 19966.5,
-      "events": 2791,
-      "input_tokens": 182649799,
-      "output_tokens": 789640,
-      "total_tokens": 183439439
+      "avg_latency_ms": 19935.0,
+      "events": 2824,
+      "input_tokens": 184910637,
+      "output_tokens": 797924,
+      "total_tokens": 185708561
     },
-    "total_tokens": 7039523762
+    "total_tokens": 7041792884
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
