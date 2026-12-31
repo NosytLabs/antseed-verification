@@ -1,19 +1,19 @@
 {
   "ants": {},
-  "generated_at": 1798681601.048095,
-  "generated_at_iso": "2026-12-31T01:46:41Z",
+  "generated_at": 1798681902.1964347,
+  "generated_at_iso": "2026-12-31T01:51:42Z",
   "models": [
     {
-      "avg_ms": 57042.8,
+      "avg_ms": 57032.0,
       "errors": 3671,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 126587
+      "requests": 126620
     },
     {
-      "avg_ms": 29118.6,
+      "avg_ms": 29125.3,
       "errors": 1450,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 41314
+      "requests": 41315
     },
     {
       "avg_ms": 20968.0,
@@ -108,7 +108,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 93993
+    "uptime_s": 94294
   },
   "timeline": [
     {
@@ -949,31 +949,31 @@
     {
       "errors": 2,
       "hour": "2026-12-31T01:00Z",
-      "requests": 320
+      "requests": 354
     }
   ],
   "traffic": {
-    "avg_latency_ms": 35074.6,
-    "avg_ms": 45590.8,
-    "completed": 180418,
+    "avg_latency_ms": 35073.2,
+    "avg_ms": 45587.3,
+    "completed": 180454,
     "errors": 6062,
     "free_tier_buyers": 56,
     "free_tier_calls": 319,
     "free_tier_ips": 22,
-    "input_tokens": 6654198057,
+    "input_tokens": 6656606002,
     "max_ms": 1436160,
-    "output_tokens": 242487863,
-    "req_bytes": 40497237445,
-    "requests": 196300,
-    "resp_bytes": 16032777090,
+    "output_tokens": 242498731,
+    "req_bytes": 40510295924,
+    "requests": 196334,
+    "resp_bytes": 16034997930,
     "today": {
-      "avg_latency_ms": 30072.9,
-      "events": 662,
-      "input_tokens": 40362345,
-      "output_tokens": 239252,
-      "total_tokens": 40601597
+      "avg_latency_ms": 29937.2,
+      "events": 699,
+      "input_tokens": 42770290,
+      "output_tokens": 250120,
+      "total_tokens": 43020410
     },
-    "total_tokens": 6896685920
+    "total_tokens": 6899104733
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
