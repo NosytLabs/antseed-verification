@@ -1,19 +1,19 @@
 {
   "ants": {},
-  "generated_at": 1798767832.8933318,
-  "generated_at_iso": "2027-01-01T01:43:52Z",
+  "generated_at": 1798768135.1592116,
+  "generated_at_iso": "2027-01-01T01:48:55Z",
   "models": [
     {
-      "avg_ms": 54214.5,
+      "avg_ms": 54204.5,
       "errors": 3671,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 135916
+      "requests": 135950
     },
     {
-      "avg_ms": 29619.3,
+      "avg_ms": 29617.9,
       "errors": 1458,
       "model": "zai-org/GLM-5.3-Flash",
-      "requests": 41692
+      "requests": 41694
     },
     {
       "avg_ms": 20968.0,
@@ -108,7 +108,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 180224
+    "uptime_s": 180527
   },
   "timeline": [
     {
@@ -949,31 +949,31 @@
     {
       "errors": 0,
       "hour": "2027-01-01T01:00Z",
-      "requests": 296
+      "requests": 332
     }
   ],
   "traffic": {
-    "avg_latency_ms": 34399.4,
-    "avg_ms": 44359.6,
-    "completed": 190072,
+    "avg_latency_ms": 34396.2,
+    "avg_ms": 44354.3,
+    "completed": 190107,
     "errors": 6070,
     "free_tier_buyers": 56,
     "free_tier_calls": 319,
     "free_tier_ips": 22,
-    "input_tokens": 7293405250,
+    "input_tokens": 7295666098,
     "max_ms": 1436160,
-    "output_tokens": 245718404,
-    "req_bytes": 44200402171,
-    "requests": 206007,
-    "resp_bytes": 16638782447,
+    "output_tokens": 245726532,
+    "req_bytes": 44213857503,
+    "requests": 206043,
+    "resp_bytes": 16640377169,
     "today": {
-      "avg_latency_ms": 30978.1,
-      "events": 706,
-      "input_tokens": 46815786,
-      "output_tokens": 710202,
-      "total_tokens": 47525988
+      "avg_latency_ms": 30238.5,
+      "events": 740,
+      "input_tokens": 49076634,
+      "output_tokens": 718330,
+      "total_tokens": 49794964
     },
-    "total_tokens": 7539123654
+    "total_tokens": 7541392630
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
