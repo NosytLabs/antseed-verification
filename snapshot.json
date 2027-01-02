@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1798876135.8551447,
-  "generated_at_iso": "2027-01-02T07:48:55Z",
+  "generated_at": 1798876435.4992568,
+  "generated_at_iso": "2027-01-02T07:53:55Z",
   "models": [
     {
-      "avg_ms": 53059.1,
+      "avg_ms": 53050.6,
       "errors": 3671,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 140097
+      "requests": 140130
     },
     {
       "avg_ms": 29687.0,
@@ -16,10 +16,10 @@
       "requests": 41863
     },
     {
-      "avg_ms": 20910.3,
+      "avg_ms": 20909.6,
       "errors": 918,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 28109
+      "requests": 28110
     },
     {
       "avg_ms": 34186.9,
@@ -113,7 +113,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 31701
+    "uptime_s": 32000
   },
   "timeline": [
     {
@@ -954,31 +954,31 @@
     {
       "errors": 0,
       "hour": "2027-01-02T07:00Z",
-      "requests": 352
+      "requests": 386
     }
   ],
   "traffic": {
-    "avg_latency_ms": 34182.1,
-    "avg_ms": 43780.9,
-    "completed": 194519,
+    "avg_latency_ms": 34180.1,
+    "avg_ms": 43776.8,
+    "completed": 194557,
     "errors": 6071,
     "free_tier_buyers": 56,
     "free_tier_calls": 319,
     "free_tier_ips": 22,
-    "input_tokens": 7573239966,
+    "input_tokens": 7575658867,
     "max_ms": 1579499,
-    "output_tokens": 246849209,
-    "req_bytes": 45831866998,
-    "requests": 210487,
-    "resp_bytes": 16876267172,
+    "output_tokens": 246859936,
+    "req_bytes": 45844234244,
+    "requests": 210521,
+    "resp_bytes": 16878534273,
     "today": {
-      "avg_latency_ms": 15726.1,
-      "events": 3226,
-      "input_tokens": 212302663,
-      "output_tokens": 838206,
-      "total_tokens": 213140869
+      "avg_latency_ms": 15808.7,
+      "events": 3263,
+      "input_tokens": 214721564,
+      "output_tokens": 848933,
+      "total_tokens": 215570497
     },
-    "total_tokens": 7820089175
+    "total_tokens": 7822518803
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
