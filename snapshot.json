@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1798859409.5640733,
-  "generated_at_iso": "2027-01-02T03:10:09Z",
+  "generated_at": 1798859714.699112,
+  "generated_at_iso": "2027-01-02T03:15:14Z",
   "models": [
     {
-      "avg_ms": 53600.5,
+      "avg_ms": 53591.2,
       "errors": 3671,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 138231
+      "requests": 138266
     },
     {
       "avg_ms": 29725.1,
@@ -16,10 +16,10 @@
       "requests": 41804
     },
     {
-      "avg_ms": 20937.2,
+      "avg_ms": 20940.9,
       "errors": 918,
       "model": "MiniMaxAI/MiniMax-M2.7",
-      "requests": 28045
+      "requests": 28049
     },
     {
       "avg_ms": 34186.9,
@@ -113,7 +113,7 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 14974
+    "uptime_s": 15279
   },
   "timeline": [
     {
@@ -954,31 +954,31 @@
     {
       "errors": 0,
       "hour": "2027-01-02T03:00Z",
-      "requests": 71
+      "requests": 110
     }
   ],
   "traffic": {
-    "avg_latency_ms": 34355.5,
-    "avg_ms": 44072.3,
-    "completed": 192534,
+    "avg_latency_ms": 34353.0,
+    "avg_ms": 44067.9,
+    "completed": 192568,
     "errors": 6071,
     "free_tier_buyers": 56,
     "free_tier_calls": 319,
     "free_tier_ips": 22,
-    "input_tokens": 7446965754,
+    "input_tokens": 7449135579,
     "max_ms": 1579499,
-    "output_tokens": 246344542,
-    "req_bytes": 45101297522,
-    "requests": 208498,
-    "resp_bytes": 16766963948,
+    "output_tokens": 246354460,
+    "req_bytes": 45115438331,
+    "requests": 208537,
+    "resp_bytes": 16768941692,
     "today": {
-      "avg_latency_ms": 16605.9,
-      "events": 1299,
-      "input_tokens": 86028451,
-      "output_tokens": 333539,
-      "total_tokens": 86361990
+      "avg_latency_ms": 16655.9,
+      "events": 1332,
+      "input_tokens": 88198276,
+      "output_tokens": 343457,
+      "total_tokens": 88541733
     },
-    "total_tokens": 7693310296
+    "total_tokens": 7695490039
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
