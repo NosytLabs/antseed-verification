@@ -1,13 +1,13 @@
 {
   "ants": {},
-  "generated_at": 1798890911.9561918,
-  "generated_at_iso": "2027-01-02T11:55:11Z",
+  "generated_at": 1798891213.9024374,
+  "generated_at_iso": "2027-01-02T12:00:13Z",
   "models": [
     {
-      "avg_ms": 52657.8,
+      "avg_ms": 52650.8,
       "errors": 3671,
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "requests": 141726
+      "requests": 141762
     },
     {
       "avg_ms": 29736.8,
@@ -113,14 +113,9 @@
     "provider": "oma-ai",
     "signaling_port": 56882,
     "state": "seeding",
-    "uptime_s": 46477
+    "uptime_s": 46779
   },
   "timeline": [
-    {
-      "errors": 0,
-      "hour": "2026-12-26T05:00Z",
-      "requests": 401
-    },
     {
       "errors": 0,
       "hour": "2026-12-26T06:00Z",
@@ -954,31 +949,36 @@
     {
       "errors": 0,
       "hour": "2027-01-02T11:00Z",
-      "requests": 384
+      "requests": 419
+    },
+    {
+      "errors": 0,
+      "hour": "2027-01-02T12:00Z",
+      "requests": 1
     }
   ],
   "traffic": {
-    "avg_latency_ms": 34079.2,
-    "avg_ms": 43587.1,
-    "completed": 196266,
+    "avg_latency_ms": 34077.7,
+    "avg_ms": 43584.0,
+    "completed": 196298,
     "errors": 6072,
     "free_tier_buyers": 56,
     "free_tier_calls": 319,
     "free_tier_ips": 22,
-    "input_tokens": 7684955621,
+    "input_tokens": 7687147809,
     "max_ms": 1579499,
-    "output_tokens": 247276929,
-    "req_bytes": 46475636701,
-    "requests": 212232,
-    "resp_bytes": 16964117647,
+    "output_tokens": 247285094,
+    "req_bytes": 46489883053,
+    "requests": 212268,
+    "resp_bytes": 16965858001,
     "today": {
-      "avg_latency_ms": 17575.7,
-      "events": 4919,
-      "input_tokens": 324018318,
-      "output_tokens": 1265926,
-      "total_tokens": 325284244
+      "avg_latency_ms": 17614.2,
+      "events": 4951,
+      "input_tokens": 326210506,
+      "output_tokens": 1274091,
+      "total_tokens": 327484597
     },
-    "total_tokens": 7932232550
+    "total_tokens": 7934432903
   },
   "wallet": {
     "address": "0x7b35030F77793159E86933E678B4e502c8FD9509",
